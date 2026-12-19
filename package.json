@@ -1,0 +1,26 @@
+{
+  "name": "businnect",
+  "version": "0.0.1",
+  "description": "Businnect SDK for Node: posts, comments, votes, blog articles, image uploads, group messages and outbound webhooks.",
+  "license": "MIT",
+  "author": "Businnect <support@businnect.com>",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" }
+  },
+  "files": ["dist", "README.md", "CHANGELOG.md", "LICENSE"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsc -p tsconfig.json && node --test dist-test/tests/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": { "@types/node": "^22.0.0", "typescript": "^5.6.0" },
+  "engines": { "node": ">=18" },
+  "keywords": ["businnect", "sdk", "api", "webhooks"],
+  "repository": { "type": "git", "url": "git+https://github.com/BusinnectCode/businnect_typescript.git" },
+  "homepage": "https://docs.businnect.com/developers/api/"
+}
