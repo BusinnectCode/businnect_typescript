@@ -27,7 +27,7 @@ Create a token in your account settings, as shown in https://docs.businnect.com/
 ## Installation
 
 ```bash
-npm install github:BusinnectCode/businnect_typescript
+npm install businnect
 ```
 
 ## Quick Start
